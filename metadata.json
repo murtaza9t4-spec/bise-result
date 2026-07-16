@@ -1,0 +1,6 @@
+{
+  "name": "BISE Larkana Results Booking 2026",
+  "description": "Secure online registration and booking portal for the Board of Intermediate and Secondary Education (BISE) Larkana 2026 annual examination results for 9th and 10th classes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
